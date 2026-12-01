@@ -58,5 +58,8 @@ else:
     distances = []
     indices = []
 
-with open(f"result_count/{knn_dist}/pairs1_{year}_{jday}.txt", "w") as f:
+output_dir = f"result_count/{knn_dist}"
+os.makedirs(output_dir, exist_ok=True)
+
+with open(f"{output_dir}/pairs1_{year}_{jday}.txt", "w") as f:
     f.writelines(f"{i},{j}\n" for i in range(len(indices)) for j in indices[i] if i <= j)
