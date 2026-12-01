@@ -372,11 +372,7 @@ The corresponding CSV contains:
 
 Annual accumulated station-pair counts are calculated as:
 
-$$
-N_{\mathrm{annual}}(R)
-=
-\sum_{d \in \mathrm{year}} N_{\mathrm{daily}}(d,R)
-$$
+$$N_{\mathrm{annual}}(R) = \sum_{d \in \mathrm{year}} N_{\mathrm{daily}}(d,R)$$
 
 where $R$ is the maximum interstation distance.
 
